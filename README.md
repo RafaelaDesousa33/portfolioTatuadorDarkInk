@@ -8,8 +8,7 @@ Site desenvolvido para apresentar o trabalho de um tatuador, com foco em um desi
 
 * HTML5
 * CSS3
-* JavaScript
-* Boostrap
+* Bootstrap
 * Font Awesome
 
 ## Funcionalidades
