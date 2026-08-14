@@ -1,0 +1,420 @@
+/* geral */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/*navbar*/
+.navbar {
+    border-bottom: 1px solid #000;
+    background-color: #000;
+}
+
+.navbar-brand {
+    text-transform: uppercase;
+    font-weight: bolder;
+    color: #fff;
+    border-bottom: 1px solid #FFA500;
+}
+
+.navbar-nav {
+    margin-left: 800px;
+}
+
+.nav-item {
+    margin-left: 20px;
+    text-transform: uppercase;
+}
+
+.nav-item a {
+    color: #fff;
+    font-weight: bolder;
+}
+
+.nav-item a:hover {
+    color: #FFA500;
+}
+
+.nav-item a:focus {
+    border-bottom: 1px solid #FFA500;
+    color: #fff;
+}
+
+.navbar-toggler-icon {
+    color: #fff;
+}
+
+/*container_header*/
+#container_header {
+    padding-top: 40px;
+    padding-left: 40px;
+    background: url("../imagens/imagem_fundo_header.png")no-repeat;
+    background-size: contain;
+    background-color: #000;
+    background-position: center;
+    height: 400px;
+}
+
+#container_header .message_tatuagens_autorais,
+.container_title,
+#btn_ver_trabalhos {
+    text-transform: uppercase;
+}
+
+.container_title,
+.messagem_history {
+    color: #fff;
+}
+
+#container_header .messagem_history,
+#btn_ver_trabalhos {
+    margin-top: 20px;
+}
+
+.message_tatuagens_autorais,
+.span_orange {
+    color: #FFA500;
+}
+
+#btn_ver_trabalhos {
+    width: 200px;
+    padding: 5px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    border: 1px solid #FFA500;
+    background-color: #000;
+    color: #FFA500;
+    transition: all 0.25s ease;
+}
+
+
+#btn_ver_trabalhos:hover {
+    transform: scale(1.1);
+    color: #fff;
+    cursor: pointer;
+}
+
+/*container_bio*/
+#container_bio {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+    background-color: #000;
+}
+
+#container_bio__img img {
+    width: 300px;
+    height: 400px;
+    border-radius: 10px;
+}
+
+#container_bio__text {
+    padding-top: 30px;
+}
+
+#btn_saibaMais {
+    margin-top: 20px;
+    width: 200px;
+    padding: 5px;
+    color: #FFA500;
+    background-color: transparent;
+    border: 1px solid #FFA500;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: all 0.25s ease;
+}
+
+#btn_saibaMais:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+    color: #fff;
+}
+
+#paragraph_title {
+    color: #FFA500;
+    text-transform: uppercase;
+}
+
+#subtitle_container_bio__text {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+#paragraph_about_me {
+    color: #fff;
+}
+
+/*container_works*/
+#container_works {
+    padding-top: 30px;
+    text-align: center;
+    background-color: #000;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 20px;
+}
+
+#container_works__img {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+
+}
+
+.container_works__paragraph {
+    color: #FFA500;
+    text-transform: uppercase;
+}
+
+.container_works__subtitle {
+    text-transform: uppercase;
+    font-size: 30px;
+    color: #fff;
+}
+
+.box_work img {
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #fff;
+}
+
+#container_works__btn_verMais {
+    width: 200px;
+    margin-top: 20px;
+    padding: 5px;
+    color: #FFA500;
+    background-color: transparent;
+    border: 1px solid #FFA500;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: all 0.25s ease;
+}
+
+#container_works__btn_verMais:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+    color: #fff;
+}
+
+
+/*container_form*/
+#container_form {
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #000;
+    color: #fff;
+}
+
+#container_form__form form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-bottom: 20px;
+}
+
+#container_form__form form input,
+#container_form__form form textarea {
+    border-radius: 5px;
+    background-color: transparent;
+    color: #fff;
+}
+
+#input_name_user,
+#input_email_user {
+    width: 300px;
+    height: 40px;
+    text-align: center;
+}
+
+#input_message_user {
+    text-align: center;
+}
+
+#btn_enviar {
+    padding: 1px;
+    border-radius: 5px;
+    background-color: #FFA500;
+    text-transform: uppercase;
+    transition: all 0.25s ease;
+}
+
+#btn_enviar:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+    color: #fff;
+}
+
+#container_form__text p i {
+    margin-right: 10px;
+    color: #FFA500;
+}
+
+#container_form__text p {
+    margin-top: 20px;
+}
+
+#title_paragraph_container_form_text {
+    color: #FFA500;
+    text-transform: uppercase;
+}
+
+#subtitle_container_form_text {
+    text-transform: uppercase;
+}
+
+/*container_footer*/
+#container_footer {
+    text-align: center;
+    color: #fff;
+    background-color: #000;
+    padding-top: 50px;
+    padding-bottom: 20px;
+    border-top: 1px solid #fff;
+}
+
+/*media queries*/
+/* X-Small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+
+    /*navbar*/
+    .navbar-nav {
+        margin: 10px;
+
+    }
+
+    /*container_bio*/
+    #container_bio {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .paragraph_about_me {
+        font-size: 10px;
+        padding: 8px;
+    }
+
+    #btn_saibaMais {
+        margin: 0 20px auto;
+        display: block;
+    }
+
+    /*container_works*/
+    #container_works__img {
+        flex-direction: column;
+    }
+
+    .box_work {
+        margin-bottom: 20px;
+    }
+
+    .box_work img {
+        width: 100%;
+    }
+
+    #container_works__btn_verMais {
+        margin-bottom: 20px;
+    }
+
+
+}
+
+
+
+/* Small devices (landscape phones, less than 768px) */
+@media (max-width: 767.98px) {
+
+    /*navbar*/
+    .navbar-nav {
+        margin: 10px;
+    }
+
+
+    /*container_bio*/
+    #container_bio {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .paragraph_about_me {
+        font-size: 10px;
+        padding: 8px;
+    }
+
+    #btn_saibaMais {
+        margin-bottom: 20px;
+    }
+
+    /*container_works*/
+    #container_works__img {
+        flex-direction: column;
+    }
+
+    .box_work {
+        margin-bottom: 20px;
+    }
+
+    #container_works__btn_verMais {
+        margin-bottom: 20px;
+    }
+
+    /*container_form*/
+    #container_form {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 20px;
+    }
+}
+
+/* Medium devices (tablets, less than 992px) */
+@media (max-width: 991.98px) {
+
+    /*navbar*/
+    .navbar-nav {
+        margin: 10px;
+
+    }
+
+
+    /*container_works*/
+    #container_works__img {
+        flex-direction: column;
+    }
+
+    .box_work {
+        margin-top: 20px;
+    }
+
+    .box_work img {
+        width: 100%;
+    }
+}
+
+/* Large devices (desktops, less than 1200px) */
+@media (max-width: 1199.98px) {
+
+    /*navbar*/
+    .navbar-nav {
+        margin-left: 100px;
+
+    }
+
+
+    /*container_works*/
+    #container_works__img {
+        flex-direction: column;
+    }
+
+    .box_work {
+        margin-top: 20px;
+    }
+
+    .box_work img {
+        width: 100%;
+    }
+}
+
+/* X-Large devices (large desktops, less than 1400px) */
+@media (max-width: 1399.98px) {}

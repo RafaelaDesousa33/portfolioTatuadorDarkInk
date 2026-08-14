@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Tatuador - Dark Ink</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!--font awesome 5-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!--boostrap 5-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">Dark INK</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"><i class="fas fa-bars"></i></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Sobre</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Trabalhos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contato</a>
+                    </li>
+
+                </ul><!--fim navbar-nav-->
+
+            </div><!--fim collapse-->
+
+        </div><!--fim container-fluid-->
+
+    </nav><!--fim navbar-->
+
+
+
+    <header>
+        <div id="container_header">
+            <p class="message_tatuagens_autorais">Tatuagens autorais</p>
+            <h1 class="container_title">Arte na pele,<br> expressão da <span class="span_orange">alma</span></h1>
+
+            <p class="messagem_history">Cada tatuagem conta uma historia<br> Vamos contar a sua?</p>
+
+            <button id="btn_ver_trabalhos">Ver trabalhos</button>
+
+        </div><!--fim container_header-->
+    </header>
+
+
+    <main>
+        <div id="container_bio">
+
+            <div id="container_bio__img">
+                <img src="imagens/imagem_tatuador_bio.jfif" alt="imagem tatuador">
+            </div><!--fim container_bio__img-->
+
+            <div id="container_bio__text">
+
+
+                <p id="paragraph_title">Sobre mim</p>
+
+                <h5 id="subtitle_container_bio__text">Tatuador por paixão</h5>
+
+                <p id="paragraph_about_me">Há mais de 6 anos transformando ideias em arte.<br> Trabalho com realismo,
+                    blackwork, fine line e
+                    estilos<br> personalizados, sempre com foco em qualidade,<br> segurança e originalidade.</p>
+
+                <button id="btn_saibaMais">Saiba mais</button>
+
+            </div><!--fim container_bio__text-->
+
+
+        </div><!--fim container_bio-->
+
+
+
+        <div id="container_works">
+
+            <p class="container_works__paragraph">Trabalhos</p>
+            <h5 class="container_works__subtitle">Alguns dos meus trabalhos</h5>
+
+            <div id="container_works__img">
+
+                <div class="box_work">
+                    <img src="imagens/tatuagem1.jfif" alt="imagem tatuagem">
+                </div><!--fim box_work-->
+
+                <div class="box_work">
+                    <img src="imagens/tatuagem2.jfif" alt="imagem tatuagem">
+                </div><!--fim box_work-->
+
+                <div class="box_work">
+                    <img src="imagens/tatuagem3.jfif" alt="imagem tatuagem">
+                </div><!--fim box_work-->
+
+                <div class="box_work">
+                    <img src="imagens/tatuagem4.jfif" alt="imagem tatuagem">
+                </div><!--fim box_work-->
+
+                <div class="box_work">
+                    <img src="imagens/tatuagem5.jfif" alt="imagem tatuagem">
+                </div><!--fim box_work-->
+
+                <div class="box_work">
+                    <img src="imagens/tatuagem6.jfif" alt="imagem tatuagem">
+                </div><!--fim box_work-->
+
+            </div><!--fim container_works__img-->
+
+
+            <button id="container_works__btn_verMais">Ver mais</button>
+
+        </div><!--fim container_works-->
+
+
+
+        <div id="container_form">
+
+            <div id="container_form__text">
+                <p id="title_paragraph_container_form_text">Contato</p>
+                <h5 id="subtitle_container_form_text">Vamos fazer sua ideia ganhar vida?</h5>
+
+                <p> <i class="fab fa-instagram"></i> @darkink.tatto</p>
+                <p><i class="fab fa-whatsapp"></i> (11) 99999-9999</p>
+                <p> <i class="fas fa-envelope"></i>contato@darkink.com</p>
+                <p> <i class="fas fa-map-marker-alt"></i>São Paulo - SP</p>
+            </div><!--fim container_form__text-->
+
+            <div id="container_form__form">
+                <form>
+                    <input type="text" name="name_user" id="input_name_user" placeholder="Nome">
+                    <input type="email" name="email_user" id="input_email_user" placeholder="Email">
+                    <textarea name="message_user" id="input_message_user" rows="5" placeholder="Mensagem"></textarea>
+
+                    <button id="btn_enviar">Enviar mensagem</button>
+                </form>
+
+            </div><!--fim container_form__form-->
+
+        </div><!--fim container_form-->
+    </main>
+
+
+    <footer>
+        <div id="container_footer">
+            <p>&copy; Dark ink Tattos. Todos os direitos reservados</p>
+
+        </div><!--fim container_footer-->
+
+    </footer>
+
+
+    <!--scripts-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
